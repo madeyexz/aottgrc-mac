@@ -40,9 +40,17 @@
 		<data>
 		oC6uit6YSIRoKTksUTx24b9j/Oo=
 		</data>
+		<key>Resources/PlatformInfo</key>
+		<data>
+		CLzi2aMga/DXFD2GgzGXqFNPq8Y=
+		</data>
 		<key>Resources/Presets/Weather.json</key>
 		<data>
 		aAAq30Q+YAz93XzJ4uGnR/dULDs=
+		</data>
+		<key>Resources/RCAssets.unity3d</key>
+		<data>
+		tg0WJ0jAPgDbgz9doKoqaBEd+5k=
 		</data>
 		<key>Resources/ScreenSelector.nib/classes.nib</key>
 		<data>
@@ -644,37 +652,29 @@
 		<dict>
 			<key>cdhash</key>
 			<data>
-			QeA6KswqHYq4FtDp7N6QOPZ1pm0=
+			Vya/j4fmMBgBa5o0B53s9VT5Yb8=
 			</data>
 			<key>requirement</key>
-			<string>cdhash H"c9ee9fb2e46a86b35668532c88e40975f8b13a9e" or cdhash H"41e03a2acc2a1d8ab816d0e9ecde9038f675a66d" or cdhash H"1222ca640d32f66e2f5b8586dfe237f51b27845f" or cdhash H"a5346fba4afe3baf97226cb1f5090c887501deb6"</string>
+			<string>identifier libMonoPosixHelper and anchor apple generic and certificate 1[field.1.2.840.113635.100.6.2.6] /* exists */ and certificate leaf[field.1.2.840.113635.100.6.1.13] /* exists */ and certificate leaf[subject.OU] = S6DSG73W3P</string>
 		</dict>
 		<key>Frameworks/MonoEmbedRuntime/osx/libmono.0.dylib</key>
 		<dict>
 			<key>cdhash</key>
 			<data>
-			9jy44axq6YrB4mbkrdtWqqt69V4=
+			iSPv559FP0oMsVASQDZYlGoDRo0=
 			</data>
 			<key>requirement</key>
-			<string>cdhash H"f681a54736a611b72297eae77e482ab9142208e4" or cdhash H"f63cb8e1ac6ae98ac1e266e4addb56aaab7af55e" or cdhash H"0341c17a8e2b0ba1bfc19a312fd409e37b0c4ae6" or cdhash H"420d39eedfa9f75533aae422150006ee1c80fd50"</string>
+			<string>identifier "libmono.0" and anchor apple generic and certificate 1[field.1.2.840.113635.100.6.2.6] /* exists */ and certificate leaf[field.1.2.840.113635.100.6.1.13] /* exists */ and certificate leaf[subject.OU] = S6DSG73W3P</string>
 		</dict>
 		<key>PlatformInfo</key>
 		<dict>
-			<key>cdhash</key>
-			<data>
-			s4Job+g9JFvCbhERAwuA6DuNRJ8=
-			</data>
-			<key>requirement</key>
-			<string>cdhash H"b382686fe83d245bc26e1111030b80e83b8d449f"</string>
+			<key>symlink</key>
+			<string>Resources/PlatformInfo</string>
 		</dict>
 		<key>RCAssets.unity3d</key>
 		<dict>
-			<key>cdhash</key>
-			<data>
-			tmYC3+a6lw66r+RBdk0JPHAPyTs=
-			</data>
-			<key>requirement</key>
-			<string>cdhash H"b66602dfe6ba970ebaafe441764d093c700fc93b"</string>
+			<key>symlink</key>
+			<string>Resources/RCAssets.unity3d</string>
 		</dict>
 		<key>Resources/Ageia.tif</key>
 		<dict>
@@ -775,6 +775,17 @@
 			OnrMbVNoMkOR+tXYwAnpF4dkuckU5DDLw164Y1bw5Pg=
 			</data>
 		</dict>
+		<key>Resources/PlatformInfo</key>
+		<dict>
+			<key>hash</key>
+			<data>
+			CLzi2aMga/DXFD2GgzGXqFNPq8Y=
+			</data>
+			<key>hash2</key>
+			<data>
+			izeVqiU5CBEGTY5yduVjhLcg1446sngOQVx9ydTpUis=
+			</data>
+		</dict>
 		<key>Resources/Presets/Weather.json</key>
 		<dict>
 			<key>hash</key>
@@ -784,6 +795,17 @@
 			<key>hash2</key>
 			<data>
 			qKsZAI/Oku1gEREBWQMPt9Y4jbqGQJbg737kIG4HRUc=
+			</data>
+		</dict>
+		<key>Resources/RCAssets.unity3d</key>
+		<dict>
+			<key>hash</key>
+			<data>
+			tg0WJ0jAPgDbgz9doKoqaBEd+5k=
+			</data>
+			<key>hash2</key>
+			<data>
+			p/+rv19eiLq8s9EiWc5eXaZqYVAI+8sA+ncP9esN/Xc=
 			</data>
 		</dict>
 		<key>Resources/ScreenSelector.nib/classes.nib</key>
