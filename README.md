@@ -7,7 +7,7 @@ This repository is a personal copy. The game, its assets, the Unity engine and t
 
 ## Run it
 
-Download `AottgRC-macOS-v1.0.zip` from the [v1.0 release](https://github.com/madeyexz/aottgrc-mac/releases/tag/v1.0) and unzip it. In Finder, move `AottgRC.app` out of Downloads, for example to `~/Games`, then open it. macOS asks once if you want to open an app from the internet. Click **Open**.
+Download `AottgRC-macOS-v1.1.zip` from the [latest release](https://github.com/madeyexz/aottgrc-mac/releases/latest) and unzip it. In Finder, move `AottgRC.app` out of Downloads, for example to `~/Games`, then open it. macOS asks once if you want to open an app from the internet. Click **Open**.
 
 If you open the app without moving it in Finder first, macOS runs it from a read-only copy, and the game cannot save your settings.
 
@@ -26,6 +26,7 @@ The included `UserData` has Reel in = WheelUp and Reel out = WheelDown, which su
 | Scroll-wheel reel in does nothing while you hold gas | Engine patch: horizontal scroll counts as wheel input. |
 | One wheel notch held reel in for only one frame | Game code patch. |
 | Gatekeeper rejected the notarized app | Build changes for signing, below. |
+| No way to change the window size | Engine patch: the window is resizable. Drag its edges; the game saves the size when you quit. |
 
 ### Engine patches (`Contents/MacOS/AottgRC`)
 
@@ -39,6 +40,8 @@ new: f20f588d60ffffff f20f58c8 f20f5ac1 f30f118394000000 0f1f840000000000 0f1f40
 ```
 
 **No resolution dialog.** In `DisplayScreenSelectorIfNecessary()`, the check for "dialog enabled" (`je` at `0x71407c`) is now an unconditional jump to the "dialog disabled" path: `0f 84` → `90 e9`. Holding Option at launch no longer shows the dialog.
+
+**Resizable window.** `AllowResizeableWindow()` returned the build's `resizableWindow` player setting, which was off. The check (`je` at `0x70ed7e`) is now two `nop`s, so the window gets a resizable style mask. Unity's `windowDidResize:` already applies the new size and saves it as `Screenmanager Resolution Width/Height`.
 
 ### Game code patch (`Contents/Data/Managed/Assembly-CSharp.dll`)
 
@@ -81,8 +84,8 @@ Multiplayer → Settings → App ID accepts a custom Photon App ID (a free PUN a
 ## SHA-256
 
 ```
-61fd0303e6b10bef91f45a7bcf163d84ac7feb3ea66a9f8a08faf2850f42a858  AottgRC-macOS-v1.0.zip (release asset)
-e1597cddda1707d6381afe7e1851375d659942c42096188c49e0e29bfdd669b0  AottgRC.app/Contents/MacOS/AottgRC (patched, signed)
+114258878a6f6cd46ddd9bebfd2c287346632f89610e57872a500307c63401d1  AottgRC-macOS-v1.1.zip (release asset)
+965749d957cca76af1b9202653e5fcad81fea77891bd2c2ab8cfbb440d698cbb  AottgRC.app/Contents/MacOS/AottgRC (patched, signed)
 7477816fe0e3c99888615175c3dfc2eb59c9138dccd93e882b6a87d89e9ece8c  AottgRC.app/Contents/Data/Managed/Assembly-CSharp.dll (patched)
 7ff4fb3ecfeb96c54fd0f46b4ecab1da0db6673a09631da45b33a3d190b352ec  original/AottgRC-engine
 e779b23efdd23c33f7fe7fe2510c996b9c4f02dd0b12846a884fc32f28a1c97a  original/Assembly-CSharp.dll
